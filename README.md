@@ -1,4 +1,4 @@
-# Ilias Ben Kamoun — Portfolio scientifique + Blog
+# Ilias Benkamoun — Portfolio scientifique + Blog
 
 Un site statique de portfolio scientifique et de blog technique, prêt pour GitHub Pages.
 
